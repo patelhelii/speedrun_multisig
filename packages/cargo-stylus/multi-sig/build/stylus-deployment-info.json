@@ -1,7 +1,7 @@
 {
   "network": "arbitrum-sepolia",
-  "contract_address": "0x85bd1a76e588e2539fd450afd6255806e7026049",
-  "transaction_hash": "0xf712d9bdc1eb9640b9ac2a196506a0bfe0af0939666726d576de1df8b16e4fc5",
+  "contract_address": "0xd1bd5fa1f25a078ffac8d2f50b604ac6cb543c11",
+  "transaction_hash": "0xa93045ac04e0b46e6dfbce0c5f9e5b240eea3203fc85da1f6e90aee156086100",
   "rpc_url": "https://sepolia-rollup.arbitrum.io/rpc",
-  "deployment_time": "2025-07-24T12:27:51Z"
+  "deployment_time": "2025-08-03T07:13:11Z"
 }
